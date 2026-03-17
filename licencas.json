@@ -1,0 +1,62 @@
+{
+  "ZSTORE-ABC123": {
+    "usada": true,
+    "guildId": "1464826657889058930",
+    "activatedAt": "2026-03-17T02:12:30.235Z",
+    "expiresAt": "2026-04-16T02:12:30.235Z"
+  },
+  "ZSTORE-XYZ789": {
+    "usada": true,
+    "guildId": "1478168485107466383",
+    "activatedAt": "2026-03-17T02:12:56.631Z",
+    "expiresAt": "2026-04-16T02:12:56.631Z"
+  },
+  "ZSTORE-8473629151": {
+    "usada": true,
+    "guildId": "1483295685913608464",
+    "activatedAt": "2026-03-17T02:57:35.312Z",
+    "expiresAt": "2026-04-16T02:57:35.312Z"
+  },
+  "ZSTORE-5920381746": {
+    "usada": false,
+    "guildId": "1483295685913608464",
+    "activatedAt": "2026-03-17T02:56:49.593Z",
+    "expiresAt": "2026-04-16T02:56:49.593Z"
+  },
+  "ZSTORE-7619283745": {
+    "usada": false,
+    "guildId": "1538472019384756102",
+    "activatedAt": "2026-03-17T12:33:10.912Z",
+    "expiresAt": "2026-04-17T12:33:10.912Z"
+  },
+  "ZSTORE-1837465920": {
+    "usada": false,
+    "guildId": "1492018374650912837",
+    "activatedAt": "2026-03-17T13:21:05.667Z",
+    "expiresAt": "2026-04-17T13:21:05.667Z"
+  },
+  "ZSTORE-9081726354": {
+    "usada": false,
+    "guildId": "1519283746501928374",
+    "activatedAt": "2026-03-17T14:45:59.203Z",
+    "expiresAt": "2026-04-17T14:45:59.203Z"
+  },
+  "ZSTORE-6293847102": {
+    "usada": false,
+    "guildId": "1473829105648392019",
+    "activatedAt": "2026-03-17T15:18:37.554Z",
+    "expiresAt": "2026-04-17T15:18:37.554Z"
+  },
+  "ZSTORE-3509182749": {
+    "usada": false,
+    "guildId": "1548392017465019283",
+    "activatedAt": "2026-03-17T16:07:12.998Z",
+    "expiresAt": "2026-04-17T16:07:12.998Z"
+  },
+  "ZSTORE-4829103751": {
+    "usada": false,
+    "guildId": "1501928374659182736",
+    "activatedAt": "2026-03-17T17:29:44.761Z",
+    "expiresAt": "2026-04-17T17:29:44.761Z"
+  }
+}

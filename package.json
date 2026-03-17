@@ -1,0 +1,13 @@
+{
+  "name": "discord-bot-v14",
+  "version": "1.0.0",
+  "description": "Discord bot with ticket and product system",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.25.1",
+    "dotenv": "^17.3.1"
+  }
+}

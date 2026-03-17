@@ -1,0 +1,10 @@
+{
+  "chave_pix": "SUA_CHAVE_PIX_AQUI",
+  "nome_dono": "bot-vendas",
+  "cargo_staff": null,
+  "cargo_cliente": null,
+  "canal_feedbacks": null,
+  "canal_vendas": null,
+  "canal_logs": null,
+  "licenca_chave": "ZSTORE-ABC123"
+}
